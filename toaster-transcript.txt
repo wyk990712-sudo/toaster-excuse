@@ -1,0 +1,4 @@
+User: Write a one-line excuse a toaster gives for burning breakfast, max 20 words, original and funny.
+Assistant: I wasn't burning your toast; I was giving it the tan you keep promising yourself every summer.
+User: Put it in README.md first line.
+Assistant: Done.
